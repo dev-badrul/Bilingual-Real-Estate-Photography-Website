@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K Solutions - Professional Real Estate Photography</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#26A0F0',
+secondary: '#26A0F0'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+body {
+font-family: 'Inter', sans-serif;
+}
+.hero-bg {
+background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://i.postimg.cc/0NGPC9y9/t.jpg');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+</style>
+</head>
+<body class="bg-white text-gray-900">
+<header class="bg-white shadow-sm sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-6 py-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<img style="max-width:120px;"src="https://i.postimg.cc/jdxS5wvx/yy.png">
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a href="#home" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">Home</a>
+<a href="#about" class="text-gray-700 hover:text-primary transition-colors duration-200 font-medium">About</a>
+</nav>
+<div class="flex items-center space-x-4">
+<div class="language-toggle flex items-center bg-gray-100 rounded-full p-1">
+<button class="lang-btn active px-3 py-1 rounded-full text-sm font-medium transition-all duration-200" data-lang="en">EN</button>
+<button class="lang-btn px-3 py-1 rounded-full text-sm font-medium transition-all duration-200" data-lang="fr">FR</button>
+</div>
+<button class="md:hidden w-8 h-8 flex items-center justify-center" id="mobile-menu-btn">
+<i class="ri-menu-line text-xl"></i>
+</button>
+</div>
+</div>
+<nav class="md:hidden mobile-menu hidden mt-4 pb-4 border-t border-gray-200 pt-4">
+<a href="#home" class="block py-2 text-gray-700 hover:text-primary transition-colors duration-200">Home</a>
+<a href="#about" class="block py-2 text-gray-700 hover:text-primary transition-colors duration-200">About</a>
+</nav>
+</div>
+</header>
+<main>
+<section id="home" class="hero-bg min-h-screen flex items-center justify-center text-white">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Professional Real Estate Photography</h1>
+<p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto font-light">Capturing the essence of every property with stunning visuals that sell. From drone imagery to 3D virtual tours, we bring your listings to life.</p>
+<button class="bg-primary hover:bg-blue-600 text-white px-8 py-4 !rounded-button font-semibold text-lg transition-colors duration-200 whitespace-nowrap">
+Get Started Today
+</button>
+</div>
+</section>
+<section class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4 text-gray-900">Our Services</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">Comprehensive photography solutions designed to showcase properties at their absolute best</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=professional%20real%20estate%20interior%20photography%20modern%20kitchen%20with%20island%20granite%20countertops%20stainless%20steel%20appliances%20natural%20lighting%20clean%20composition%20high-end%20residential%20property&width=400&height=300&seq=service-1&orientation=landscape')"></div>
+<div class="p-6">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-4">
+<i class="ri-camera-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3 text-gray-900">Real Estate Photography</h3>
+<p class="text-gray-600">Professional interior and exterior photography that highlights every property's unique features and selling points.</p>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=aerial%20drone%20photography%20luxury%20residential%20property%20with%20pool%20landscaped%20gardens%20modern%20architecture%20bird%20eye%20view%20professional%20real%20estate%20marketing&width=400&height=300&seq=service-2&orientation=landscape')"></div>
+<div class="p-6">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-4">
+<i class="ri-flight-takeoff-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3 text-gray-900">Drone Imaging</h3>
+<p class="text-gray-600">Stunning aerial perspectives that showcase property boundaries, landscapes, and neighborhood context.</p>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=3D%20virtual%20tour%20technology%20modern%20living%20room%20with%20VR%20headset%20overlay%20digital%20twin%20real%20estate%20visualization%20immersive%20property%20viewing%20experience&width=400&height=300&seq=service-3&orientation=landscape')"></div>
+<div class="p-6">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-4">
+<i class="ri-vr-box-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3 text-gray-900">3D Virtual Tours</h3>
+<p class="text-gray-600">Immersive virtual experiences that allow potential buyers to explore properties from anywhere in the world.</p>
+</div>
+</div>
+<div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+<div class="h-48 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=professional%20video%20production%20equipment%20filming%20luxury%20real%20estate%20property%20cinematic%20camera%20setup%20modern%20home%20interior%20marketing%20video&width=400&height=300&seq=service-4&orientation=landscape')"></div>
+<div class="p-6">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-lg mb-4">
+<i class="ri-video-line text-primary text-xl"></i>
+</div>
+<h3 class="text-xl font-semibold mb-3 text-gray-900">Video Production</h3>
+<p class="text-gray-600">Cinematic property videos and walkthroughs that create emotional connections with potential buyers.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4 text-gray-900">Portfolio Showcase</h2>
+<p class="text-xl text-gray-600">A selection of our finest work across various property types and styles</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=luxury%20modern%20living%20room%20with%20floor%20to%20ceiling%20windows%20city%20view%20contemporary%20furniture%20neutral%20colors%20professional%20real%20estate%20photography%20natural%20lighting&width=400&height=320&seq=portfolio-1&orientation=landscape')"></div>
+<div class="p-4">
+<h3 class="font-semibold text-gray-900">Modern Downtown Condo</h3>
+<p class="text-gray-600 text-sm">Interior Photography</p>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=luxury%20suburban%20house%20exterior%20with%20manicured%20landscaping%20driveway%20modern%20architecture%20twilight%20photography%20professional%20real%20estate%20marketing&width=400&height=320&seq=portfolio-2&orientation=landscape')"></div>
+<div class="p-4">
+<h3 class="font-semibold text-gray-900">Suburban Family Home</h3>
+<p class="text-gray-600 text-sm">Exterior Photography</p>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=aerial%20drone%20view%20waterfront%20property%20with%20dock%20boat%20slip%20luxury%20home%20surrounded%20by%20water%20trees%20professional%20real%20estate%20aerial%20photography&width=400&height=320&seq=portfolio-3&orientation=landscape')"></div>
+<div class="p-4">
+<h3 class="font-semibold text-gray-900">Waterfront Estate</h3>
+<p class="text-gray-600 text-sm">Drone Photography</p>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=gourmet%20kitchen%20with%20marble%20island%20pendant%20lighting%20stainless%20appliances%20hardwood%20floors%20professional%20interior%20real%20estate%20photography&width=400&height=320&seq=portfolio-4&orientation=landscape')"></div>
+<div class="p-4">
+<h3 class="font-semibold text-gray-900">Gourmet Kitchen Design</h3>
+<p class="text-gray-600 text-sm">Interior Photography</p>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=master%20bedroom%20suite%20with%20ensuite%20bathroom%20walk-in%20closet%20luxury%20bedding%20natural%20lighting%20professional%20real%20estate%20interior%20photography&width=400&height=320&seq=portfolio-5&orientation=landscape')"></div>
+<div class="p-4">
+<h3 class="font-semibold text-gray-900">Master Suite</h3>
+<p class="text-gray-600 text-sm">Interior Photography</p>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+<div class="h-64 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=commercial%20office%20building%20exterior%20modern%20glass%20architecture%20professional%20real%20estate%20photography%20urban%20setting%20business%20district&width=400&height=320&seq=portfolio-6&orientation=landscape')"></div>
+<div class="p-4">
+<h3 class="font-semibold text-gray-900">Commercial Property</h3>
+<p class="text-gray-600 text-sm">Commercial Photography</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white">
+<div class="max-w-4xl mx-auto px-6">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-bold mb-4 text-gray-900">Get In Touch</h2>
+<p class="text-xl text-gray-600">Ready to showcase your property? Let's discuss your photography needs</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8">
+<form class="space-y-6" id="contact-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+<input type="text" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors duration-200">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+<input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors duration-200">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+<input type="tel" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors duration-200">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Property Type</label>
+<div class="relative">
+<button type="button" class="property-select w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors duration-200 text-left bg-white flex items-center justify-between">
+<span class="selected-text text-gray-500">Select property type</span>
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-arrow-down-s-line text-gray-400"></i>
+</div>
+</button>
+<div class="property-options absolute top-full left-0 right-0 bg-white border border-gray-300 rounded-lg mt-1 shadow-lg z-10 hidden">
+<div class="option px-4 py-3 hover:bg-gray-50 cursor-pointer" data-value="residential">Residential Property</div>
+<div class="option px-4 py-3 hover:bg-gray-50 cursor-pointer" data-value="commercial">Commercial Property</div>
+<div class="option px-4 py-3 hover:bg-gray-50 cursor-pointer" data-value="luxury">Luxury Estate</div>
+<div class="option px-4 py-3 hover:bg-gray-50 cursor-pointer" data-value="condo">Condominium</div>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+<textarea name="message" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-colors duration-200 resize-vertical"></textarea>
+</div>
+<button type="submit" class="w-full bg-primary hover:bg-blue-600 text-white py-4 !rounded-button font-semibold text-lg transition-colors duration-200 whitespace-nowrap">
+Send Message
+</button>
+</form>
+</div>
+</div>
+</section>
+<section id="about" class="py-20 bg-gray-50">
+<div class="max-w-6xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold mb-6 text-gray-900">About K Solutions</h2>
+<div class="space-y-6 text-lg text-gray-600">
+<p>With over a decade of experience in professional photography, K Solutions specializes in capturing the essence of real estate properties through stunning visual storytelling. Our mission is to help real estate professionals showcase properties in their best light, creating compelling imagery that drives sales and engagement.</p>
+<p>We understand that every property has a unique story to tell. Whether it's a cozy family home, a luxury estate, or a commercial space, our comprehensive approach combines technical expertise with artistic vision to deliver results that exceed expectations.</p>
+<p>Our state-of-the-art equipment and innovative techniques ensure that every image, video, and virtual tour meets the highest professional standards. From drone photography that captures breathtaking aerial perspectives to immersive 3D tours that allow virtual walkthroughs, we provide the complete visual marketing solution.</p>
+<div class="grid grid-cols-2 gap-6 mt-8">
+<div class="text-center">
+<div class="text-3xl font-bold text-primary mb-2">500+</div>
+<div class="text-gray-600">Properties Photographed</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-primary mb-2">10+</div>
+<div class="text-gray-600">Years Experience</div>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="rounded-2xl overflow-hidden shadow-2xl">
+<div class="h-96 bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=professional%20photographer%20with%20camera%20equipment%20in%20modern%20real%20estate%20property%20behind%20the%20scenes%20photography%20session%20natural%20lighting%20contemporary%20setting&width=600&height=400&seq=about-image&orientation=landscape')"></div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-lg">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full">
+<i class="ri-award-line text-white text-xl"></i>
+</div>
+<div>
+<div class="font-semibold text-gray-900">Certified Professional</div>
+<div class="text-sm text-gray-600">Real Estate Photography</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<section class="py-20 bg-white">
+<div class="max-w-6xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1">
+<div class="rounded-2xl overflow-hidden shadow-xl">
+<div class="h-80 bg-cover bg-center object-top" style="background-image: url('https://readdy.ai/api/search-image?query=professional%20photographer%20carefully%20composing%20real%20estate%20interior%20shot%20with%20high-end%20camera%20equipment%20natural%20lighting%20setup%20modern%20living%20room%20attention%20to%20detail%20artistic%20approach&width=600&height=400&seq=approach-image&orientation=landscape')"></div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-4xl font-bold mb-6 text-gray-900">Our Approach to Real Estate Photography</h2>
+<div class="space-y-4 text-lg text-gray-600">
+<p>At K Solutions, we believe that exceptional real estate photography goes beyond simply taking pictures. Our approach combines technical precision with artistic vision to create images that not only showcase properties but tell their unique stories.</p>
+<p>We meticulously plan each shoot, considering factors like natural lighting, room staging, and architectural highlights. Our pre-shoot consultation ensures we understand your property's best features and target market, allowing us to tailor our photography style accordingly.</p>
+<p>Every image is carefully composed and professionally edited to enhance colors, balance lighting, and create that perfect atmosphere that makes potential buyers feel at home. We use advanced HDR techniques and professional-grade equipment to capture the full dynamic range of each space.</p>
+</div>
+<div class="mt-8 grid grid-cols-3 gap-4">
+<div class="text-center">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-3">
+<i class="ri-lightbulb-line text-primary text-xl"></i>
+</div>
+<div class="text-sm font-medium text-gray-900">Strategic Planning</div>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-3">
+<i class="ri-camera-lens-line text-primary text-xl"></i>
+</div>
+<div class="text-sm font-medium text-gray-900">Technical Excellence</div>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-full mx-auto mb-3">
+<i class="ri-palette-line text-primary text-xl"></i>
+</div>
+<div class="text-sm font-medium text-gray-900">Artistic Vision</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-20 bg-gray-50">
+<div class="max-w-6xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold mb-6 text-gray-900">Why Clients Choose K Solutions</h2>
+<div class="space-y-6">
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+<i class="ri-time-line text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2 text-gray-900">Fast Turnaround</h3>
+<p class="text-gray-600">We understand the urgency of real estate marketing. Our streamlined workflow ensures you receive professionally edited images within 24-48 hours of your shoot.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+<i class="ri-star-line text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2 text-gray-900">Consistent Quality</h3>
+<p class="text-gray-600">Every photo meets our high standards. We use professional-grade equipment and maintain consistent editing styles that enhance your brand image across all listings.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+<i class="ri-shield-check-line text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2 text-gray-900">Reliability & Trust</h3>
+<p class="text-gray-600">With over 500 successful projects, our clients trust us to deliver exceptional results on time, every time. We're fully insured and committed to professionalism.</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+<i class="ri-price-tag-3-line text-white text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-2 text-gray-900">Competitive Pricing</h3>
+<p class="text-gray-600">Premium quality doesn't have to mean premium prices. Our packages are designed to provide maximum value while fitting within your marketing budget.</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<div class="rounded-2xl overflow-hidden shadow-xl">
+<div class="h-96 bg-cover bg-center object-top" style="background-image: url('https://readdy.ai/api/search-image?query=happy%20satisfied%20real%20estate%20agents%20and%20clients%20reviewing%20beautiful%20property%20photos%20on%20tablet%20device%20professional%20photography%20results%20successful%20partnership%20collaboration&width=600&height=500&seq=clients-image&orientation=landscape')"></div>
+</div>
+<div class="mt-6 bg-white p-6 rounded-xl shadow-lg">
+<div class="flex items-center justify-between">
+<div>
+<div class="text-2xl font-bold text-primary">98%</div>
+<div class="text-sm text-gray-600">Client Satisfaction</div>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary">24-48h</div>
+<div class="text-sm text-gray-600">Delivery Time</div>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary">100%</div>
+<div class="text-sm text-gray-600">Insured & Licensed</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div>
+<div class="mb-4">
+<img style="max-width:150px;"src="https://i.postimg.cc/0ymkXYyM/yy.png">
+</div>
+<p class="text-gray-400 mb-4">Professional real estate photography services that showcase properties at their absolute best.</p>
+<div class="flex space-x-4">
+<div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors duration-200 cursor-pointer">
+<i class="ri-facebook-line"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors duration-200 cursor-pointer">
+<i class="ri-instagram-line"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors duration-200 cursor-pointer">
+<i class="ri-linkedin-line"></i>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Services</h3>
+<ul class="space-y-2 text-gray-400">
+<li><a href="#" class="hover:text-white transition-colors duration-200">Real Estate Photography</a></li>
+<li><a href="#" class="hover:text-white transition-colors duration-200">Drone Imaging</a></li>
+<li><a href="#" class="hover:text-white transition-colors duration-200">3D Virtual Tours</a></li>
+<li><a href="#" class="hover:text-white transition-colors duration-200">Video Production</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold mb-4">Contact Info</h3>
+<div class="space-y-3 text-gray-400">
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-phone-line"></i>
+</div>
+<span>(555) 123-4567</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-mail-line"></i>
+</div>
+<span>info@ksolutions.ca</span>
+</div>
+<div class="flex items-center space-x-3">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-map-pin-line"></i>
+</div>
+<span>Toronto, Ontario, Canada</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+<p>&copy; 2025 K Solutions. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script id="mobile-menu-script">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.querySelector('.mobile-menu');
+mobileMenuBtn.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+});
+</script>
+<script id="language-toggle-script">
+document.addEventListener('DOMContentLoaded', function() {
+const langButtons = document.querySelectorAll('.lang-btn');
+langButtons.forEach(button => {
+button.addEventListener('click', function() {
+langButtons.forEach(btn => btn.classList.remove('active'));
+this.classList.add('active');
+});
+});
+});
+</script>
+<script id="property-select-script">
+document.addEventListener('DOMContentLoaded', function() {
+const propertySelect = document.querySelector('.property-select');
+const propertyOptions = document.querySelector('.property-options');
+const selectedText = document.querySelector('.selected-text');
+const options = document.querySelectorAll('.option');
+propertySelect.addEventListener('click', function() {
+propertyOptions.classList.toggle('hidden');
+});
+options.forEach(option => {
+option.addEventListener('click', function() {
+selectedText.textContent = this.textContent;
+selectedText.classList.remove('text-gray-500');
+selectedText.classList.add('text-gray-900');
+propertyOptions.classList.add('hidden');
+});
+});
+document.addEventListener('click', function(e) {
+if (!propertySelect.contains(e.target) && !propertyOptions.contains(e.target)) {
+propertyOptions.classList.add('hidden');
+}
+});
+});
+</script>
+<script id="contact-form-script">
+document.addEventListener('DOMContentLoaded', function() {
+const contactForm = document.getElementById('contact-form');
+contactForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const formData = new FormData(this);
+const data = Object.fromEntries(formData);
+alert('Thank you for your message! We will get back to you within 24 hours.');
+this.reset();
+document.querySelector('.selected-text').textContent = 'Select property type';
+document.querySelector('.selected-text').classList.add('text-gray-500');
+document.querySelector('.selected-text').classList.remove('text-gray-900');
+});
+});
+</script>
+<script id="smooth-scroll-script">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+targetElement.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+});
+</script>
+<style>
+.lang-btn.active {
+background-color: #26A0F0;
+color: white;
+}
+.hero-bg {
+min-height: 100vh;
+}
+@media (max-width: 768px) {
+.hero-bg {
+background-attachment: scroll;
+}
+}
+</style>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    
+</script>
+
+</body>
+</html>
